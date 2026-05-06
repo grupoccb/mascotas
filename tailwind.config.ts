@@ -9,8 +9,17 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        bg: "#0F0E0C",
+        fg: "#FBF7F0",
+        accent: "#F97316",
+        teal: { DEFAULT: "#0D9488", 600: "#0D9488" },
+        cream: "#FBF7F0",
+        ink: "#0F0E0C",
+      },
+      fontFamily: {
+        heading: ["var(--font-heading)", "serif"],
+        body: ["var(--font-body)", "sans-serif"],
+        sans: ["var(--font-body)", "sans-serif"],
       },
     },
   },
